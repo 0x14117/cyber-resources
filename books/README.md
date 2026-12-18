@@ -69,6 +69,19 @@ Goal: be self-taught, become a gentleman, and understand myself.
 
 ---
 
+# From reel 2: "Banned Books because they were too powerful"
+
+Taken from a reel by Kuldeep Singhania (Hindi). The books aren't actually banned: "banned" is just the video's hook. All 4 are about reading people and protecting your mind.
+
+| # | Book | Author | What it's about | Copy |
+|---|------|--------|-----------------|------|
+| 16 | *Talking with Psychopaths and Savages: Beyond Evil* | Christopher Berry-Dee | True crime: the author's interviews with convicted killers, showing how dangerous people think, lie and manipulate, so you can recognise the warning signs. Dark and graphic in places. | 🔒 [Open Library](https://openlibrary.org/search?q=Talking+with+Psychopaths+and+Savages+Beyond+Evil) |
+| 17 | *The Art of Persuasion: Winning Without Intimidation* | Bob Burg | Persuading people with respect, tact and empathy instead of pressure, and dealing calmly with difficult or manipulative people. | 🔒 [Open Library](https://openlibrary.org/search?q=Winning+Without+Intimidation+Bob+Burg) |
+| 18 | *The Laws of Human Nature* | Robert Greene | 18 "laws" of human behaviour (envy, narcissism, irrationality, group thinking) to help you understand people's hidden motives, including your own. Long (600+ pages). | 🔒 [Open Library](https://openlibrary.org/search?q=The+Laws+of+Human+Nature+Robert+Greene) |
+| 19 | *The Courage to Be Disliked* | Ichiro Kishimi & Fumitake Koga | Already in the list (#13 and the Start-here plan). The reel calls it the book that makes you "mentally strong". | 🔒 [Open Library](https://openlibrary.org/search?q=The+Courage+to+Be+Disliked) |
+
+---
+
 ## Reading progress
 
 - [ ] 1. The Lives of the Artists
@@ -86,3 +99,6 @@ Goal: be self-taught, become a gentleman, and understand myself.
 - [ ] 13. The Courage to Be Disliked
 - [ ] 14. The Alchemist
 - [ ] 15. No More Mr. Nice Guy
+- [ ] 16. Talking with Psychopaths and Savages: Beyond Evil
+- [ ] 17. The Art of Persuasion
+- [ ] 18. The Laws of Human Nature
