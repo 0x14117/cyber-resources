@@ -1,0 +1,70 @@
+# 📚 Book Catalogue
+
+Reading list taken from a reel by Ryan Richardson ("Top picks"): 15 books in 5 groups of 3.
+
+**About the links**
+
+- ✅ **Free & legal**: the book is in the public domain. The links go to Project Gutenberg, the Internet Archive or a university library. Gutenberg gives you EPUB, Kindle, HTML and plain-text files (it doesn't do PDFs). The Internet Archive and Warburg links are direct PDFs.
+- 🔒 **Still under copyright**: there's no legal free PDF. You can **borrow** a digital copy from Open Library (free account) or your local or university library (LJMU Library, or Libby with a Liverpool library card), or buy it.
+
+---
+
+## 1. For polymaths
+
+| # | Book | Author | Free & legal copy |
+|---|------|--------|-------------------|
+| 1 | *Lives of the Most Eminent Painters, Sculptors & Architects* (*The Lives of the Artists*) | Giorgio Vasari (tr. Gaston du C. de Vere, 1912–15) | ✅ 10 volumes on Gutenberg: [Vol 1](https://www.gutenberg.org/ebooks/25326) · [Vol 2](https://www.gutenberg.org/ebooks/25759) · [Vol 3](https://www.gutenberg.org/ebooks/26860) · [Vol 4](https://www.gutenberg.org/ebooks/28420) · [Vol 5](https://www.gutenberg.org/ebooks/28421) · [Vol 6](https://www.gutenberg.org/ebooks/28422) · [Vol 7](https://www.gutenberg.org/ebooks/31845) · [Vol 8](https://www.gutenberg.org/ebooks/31938) · [Vol 9](https://www.gutenberg.org/ebooks/32362) · [Vol 10](https://www.gutenberg.org/ebooks/33203) |
+| 2 | *The Notebooks of Leonardo da Vinci* | Leonardo da Vinci (ed. Jean Paul Richter, 1888) | ✅ [Gutenberg – Complete](https://www.gutenberg.org/ebooks/5000) · [Read online with images (sacred-texts)](https://www.sacred-texts.com/aor/dv/) |
+| 3 | *The Book of the Courtier* | Baldassare Castiglione (tr. L. E. Opdycke, 1901) | ✅ [Direct PDF (Warburg Institute)](https://resources.warburg.sas.ac.uk/pdf/enh660b2449259.pdf) · [Internet Archive](https://archive.org/details/cu31924029052962) · [Gutenberg](https://www.gutenberg.org/ebooks/67799) |
+
+## 2. For tough guys tired of self-help
+
+| # | Book | Author | Copy |
+|---|------|--------|------|
+| 4 | *How to Stubbornly Refuse to Make Yourself Miserable About Anything—Yes, Anything!* | Albert Ellis | 🔒 [Open Library](https://openlibrary.org/search?q=How+to+Stubbornly+Refuse+to+Make+Yourself+Miserable+Ellis) |
+| 5 | *Psycho-Cybernetics* | Maxwell Maltz | 🔒 [Open Library](https://openlibrary.org/search?q=Psycho-Cybernetics+Maltz) |
+| 6 | *Power vs. Force* | David R. Hawkins | 🔒 [Open Library](https://openlibrary.org/search?q=Power+vs+Force+Hawkins) |
+
+## 3. For mastering personality types
+
+| # | Book | Author | Copy |
+|---|------|--------|------|
+| 7 | *Why Him? Why Her?* | Helen Fisher | 🔒 [Open Library](https://openlibrary.org/search?q=Why+Him+Why+Her+Helen+Fisher) |
+| 8 | *Type Talk: The 16 Personality Types That Determine How We Live, Love, and Work* | Otto Kroeger & Janet M. Thuesen | 🔒 [Open Library](https://openlibrary.org/search?q=Type+Talk+Kroeger+Thuesen) |
+| 9 | *The H Factor of Personality* | Kibeom Lee & Michael C. Ashton | 🔒 [Open Library](https://openlibrary.org/search?q=The+H+Factor+of+Personality) |
+
+## 4. For charismatic speakers
+
+| # | Book | Author | Copy |
+|---|------|--------|------|
+| 10 | *The Charisma Myth* | Olivia Fox Cabane | 🔒 [Open Library](https://openlibrary.org/search?q=The+Charisma+Myth+Cabane) |
+| 11 | *The Elements of Eloquence* | Mark Forsyth | 🔒 [Open Library](https://openlibrary.org/search?q=The+Elements+of+Eloquence+Forsyth) |
+| 12 | *Speak Like Churchill, Stand Like Lincoln* | James C. Humes | 🔒 [Open Library](https://openlibrary.org/search?q=Speak+Like+Churchill+Stand+Like+Lincoln) |
+
+## 5. For "high-testosterone men"
+
+| # | Book | Author | Copy |
+|---|------|--------|------|
+| 13 | *The Courage to Be Disliked* | Ichiro Kishimi & Fumitake Koga | 🔒 [Open Library](https://openlibrary.org/search?q=The+Courage+to+Be+Disliked) |
+| 14 | *The Alchemist* | Paulo Coelho | 🔒 [Open Library](https://openlibrary.org/search?q=The+Alchemist+Paulo+Coelho) |
+| 15 | *No More Mr. Nice Guy* | Robert A. Glover | 🔒 [Open Library](https://openlibrary.org/search?q=No+More+Mr+Nice+Guy+Glover) |
+
+---
+
+## Reading progress
+
+- [ ] 1. The Lives of the Artists
+- [ ] 2. Leonardo da Vinci – Notebooks
+- [ ] 3. The Book of the Courtier
+- [ ] 4. How to Stubbornly Refuse to Make Yourself Miserable
+- [ ] 5. Psycho-Cybernetics
+- [ ] 6. Power vs. Force
+- [ ] 7. Why Him? Why Her?
+- [ ] 8. Type Talk
+- [ ] 9. The H Factor of Personality
+- [ ] 10. The Charisma Myth
+- [ ] 11. The Elements of Eloquence
+- [ ] 12. Speak Like Churchill, Stand Like Lincoln
+- [ ] 13. The Courage to Be Disliked
+- [ ] 14. The Alchemist
+- [ ] 15. No More Mr. Nice Guy
