@@ -9,6 +9,24 @@ Reading list taken from a reel by Ryan Richardson ("Top picks"): 15 books in 5 g
 
 ---
 
+## ⭐ Start here: my reading plan
+
+Goal: be self-taught, become a gentleman, and understand myself.
+
+| Order | Book | Author | Why | Free & legal copy |
+|-------|------|--------|-----|-------------------|
+| 1 | *Meditations* | Marcus Aurelius (tr. George Long) | A Roman emperor's private notes to himself on self-discipline, character and controlling your reactions. Short entries, so read a few each night. | ✅ [Standard Ebooks (best on a phone)](https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long) · [Gutenberg](https://www.gutenberg.org/ebooks/15877) |
+| 2 | *The Courage to Be Disliked* | Ichiro Kishimi & Fumitake Koga | Understand yourself: stop living for approval, and see that your past doesn't decide your future (Adler's psychology). | 🔒 [Open Library](https://openlibrary.org/search?q=The+Courage+to+Be+Disliked) |
+| 3 | *Letters to His Son: On the Fine Art of Becoming a Man of the World and a Gentleman* | Lord Chesterfield | The "rules" of a gentleman: manners, learning, money and how to carry yourself. Read a few letters at a time. | ✅ [Gutenberg – Complete](https://www.gutenberg.org/ebooks/3361) |
+
+- [ ] Weeks 1–3: *Meditations*
+- [ ] Weeks 4–6: *The Courage to Be Disliked*
+- [ ] After that: Chesterfield's *Letters*, dipped into alongside other books
+
+---
+
+# From the reel
+
 ## 1. For polymaths
 
 | # | Book | Author | Free & legal copy |
