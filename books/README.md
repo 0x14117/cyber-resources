@@ -105,6 +105,20 @@ Taken from an Instagram carousel by MYX Family (Dec 2026). These are about break
 
 ---
 
+# From reel 4: "5 Books That Shaped History's Most Powerful Rulers"
+
+Taken from a reel by Patil Ashwin (Nov 2026). Each book is paired with a ruler who famously loved it. Read them as history and literature: knowing what shaped these leaders (including dictators) helps you understand them, it isn't an endorsement.
+
+| # | Book | Author | Ruler linked to it | What it's about | Copy |
+|---|------|--------|--------------------|-----------------|------|
+| 32 | *The Sorrows of Young Werther* (1774) | Johann Wolfgang von Goethe | Napoleon Bonaparte (said to have read it many times, and carried it on campaign in Egypt) | A short novel told in letters: a young man's hopeless love and emotional collapse. Made Goethe famous overnight. ⚠️ Ends in suicide. | ✅ [Gutenberg (tr. R. D. Boylan)](https://www.gutenberg.org/ebooks/2527) |
+| 33 | *The Water Margin* / *Outlaws of the Marsh* (14th c.) | Shi Nai'an | Mao Zedong (read it as a boy and drew on its rebel tactics) | One of China's Four Classic Novels: 108 outlaws gather in a marsh and fight a corrupt government. Long (100+ chapters). | 🔒 English: [Open Library](https://openlibrary.org/search?q=The+Water+Margin+Shi+Naian) · ✅ Chinese original: [Gutenberg](https://www.gutenberg.org/ebooks/23863) |
+| 34 | *The Prince* (1532) | Niccolò Machiavelli | Benito Mussolini (wrote an essay praising it) | A short, blunt handbook on how rulers win and keep power, judged by what works rather than what is moral. Where "Machiavellian" comes from. | ✅ [Gutenberg (tr. W. K. Marriott)](https://www.gutenberg.org/ebooks/1232) |
+| 35 | *The Godfather* (1969) | Mario Puzo | Saddam Hussein (reportedly a big fan of the book and films) | A crime novel about the Corleone mafia family: loyalty, family, revenge and how power passes from father to son. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Godfather+Mario+Puzo) |
+| 36 | *Winnetou* (1893) | Karl May | Adolf Hitler (read May's Westerns all his life) | German adventure novels set in the American Wild West: the narrator "Old Shatterhand" and his Apache blood-brother Winnetou. | ✅ English (shortened 1898 adaptation): [Gutenberg – *Winnetou, the Apache Knight*](https://www.gutenberg.org/ebooks/56823) · German original: [Projekt Gutenberg](https://projekt-gutenberg.org/authors/karl-may/books/winnetou-i/chapter/2) |
+
+---
+
 ## Reading progress
 
 - [ ] 1. The Lives of the Artists
@@ -137,3 +151,8 @@ Taken from an Instagram carousel by MYX Family (Dec 2026). These are about break
 - [ ] 29. The Art and Craft of Problem Solving
 - [ ] 30. The Nature of Economies
 - [ ] 31. Back-of-the-Envelope Physics
+- [ ] 32. The Sorrows of Young Werther
+- [ ] 33. The Water Margin
+- [ ] 34. The Prince
+- [ ] 35. The Godfather
+- [ ] 36. Winnetou
