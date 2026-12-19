@@ -119,6 +119,22 @@ Taken from a reel by Patil Ashwin (Nov 2026). Each book is paired with a ruler w
 
 ---
 
+# From post 5: "7 Books to Question Everything You Hear"
+
+Taken from an Instagram carousel by Avinash Priya (@avinashshelf, Dec 2026). All about spotting misinformation, manipulation and your own biases, which ties straight into social engineering and OSINT in cyber security.
+
+| # | Book | Author | What it's about | Copy |
+|---|------|--------|-----------------|------|
+| 37 | *The Misinformation Age: How False Beliefs Spread* | Cailin O'Connor & James Owen Weatherall | How false ideas travel through social networks and groups, and why even people honestly looking for the truth can end up believing them. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Misinformation+Age+O%27Connor) |
+| 38 | *Manufacturing Consent: The Political Economy of the Mass Media* | Edward S. Herman & Noam Chomsky | The "propaganda model": how ownership, advertisers, sources and pressure groups filter what the news covers and what it leaves out. Dense and academic. | 🔒 [Open Library](https://openlibrary.org/search?q=Manufacturing+Consent+Herman+Chomsky) |
+| 39 | *Calling Bullshit: The Art of Skepticism in a Data-Driven World* | Carl T. Bergstrom & Jevin D. West | Spotting misleading statistics, cherry-picked evidence and dodgy graphs. ⭐ Very practical. | 🔒 [Open Library](https://openlibrary.org/search?q=Calling+Bullshit+Bergstrom+West) · ✅ Free course by the authors (University of Washington): [callingbullshit.org](https://www.callingbullshit.org/) |
+| 40 | *The Scout Mindset: Why Some People See Things Clearly and Others Don't* | Julia Galef | "Soldier" thinking (defending what you already believe) vs "scout" thinking (wanting to see what's actually true), and how to become more of a scout. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Scout+Mindset+Galef) |
+| 41 | *The Folly of Fools: The Logic of Deceit and Self-Deception in Human Life* | Robert Trivers | An evolutionary biologist on why we lie to others and to ourselves, and how self-deception and overconfidence give people an edge. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Folly+of+Fools+Trivers) |
+| 42 | *Believing Bullshit: How Not to Get Sucked into an Intellectual Black Hole* | Stephen Law | A philosopher on the tricks (circular arguments, moving goalposts, emotional pressure) that let weak ideas and conspiracy theories survive criticism. | 🔒 [Open Library](https://openlibrary.org/search?q=Believing+Bullshit+Stephen+Law) |
+| 43 | *Mistakes Were Made (But Not by Me)* | Carol Tavris & Elliot Aronson | Cognitive dissonance: why people justify bad decisions and rewrite their own memories instead of admitting they were wrong. | 🔒 [Open Library](https://openlibrary.org/search?q=Mistakes+Were+Made+But+Not+by+Me) |
+
+---
+
 ## Reading progress
 
 - [ ] 1. The Lives of the Artists
@@ -156,3 +172,10 @@ Taken from a reel by Patil Ashwin (Nov 2026). Each book is paired with a ruler w
 - [ ] 34. The Prince
 - [ ] 35. The Godfather
 - [ ] 36. Winnetou
+- [ ] 37. The Misinformation Age
+- [ ] 38. Manufacturing Consent
+- [ ] 39. Calling Bullshit
+- [ ] 40. The Scout Mindset
+- [ ] 41. The Folly of Fools
+- [ ] 42. Believing Bullshit
+- [ ] 43. Mistakes Were Made (But Not by Me)
