@@ -135,6 +135,21 @@ Taken from an Instagram carousel by Avinash Priya (@avinashshelf, Dec 2026). All
 
 ---
 
+# 🕌 Islamic Books: character, the heart and barakah
+
+Taken from a reel by Berk (@berkthecoach, Nov 2026), "4 Hidden Islamic Books". Three classical works by famous scholars plus one modern book. All are about fixing yourself from the inside: daily habits, greed, the heart and blessing in your time.
+
+| # | Book | Author | What it's about | Copy |
+|---|------|--------|-----------------|------|
+| 44 | *The Beginning of Guidance* (*Bidāyat al-Hidāyah*) | Imam Abū Ḥāmid al-Ghazālī (d. 1111) | A short, practical guide to living each day well, from waking up to going to sleep: worship, manners, and guarding the tongue and heart from sins like arrogance and envy. Al-Ghazali's own "starter" book. Good to read with a teacher. | 🔒 [Open Library](https://openlibrary.org/search?q=Beginning+of+Guidance+Ghazali) (bilingual edition: White Thread Press, tr. Mashhad Al-Allaf) |
+| 45 | *The Evil of Craving for Wealth and Status* | Ibn Rajab al-Ḥanbalī (d. 1393) | A short commentary on a famous hadith that compares greed for money and status to two hungry wolves set loose on a flock of sheep. Explains how chasing these damages a person's faith, and how to cure it. | 🔒 [Open Library](https://openlibrary.org/search?q=Evil+of+Craving+for+Wealth+and+Status+Ibn+Rajab) |
+| 46 | *The Disease and the Cure* (*al-Dāʾ wa al-Dawāʾ*) | Ibn Qayyim al-Jawziyya (d. 1350) | Written as an answer to someone asking for a cure for their problems. Explains how sins affect the heart and your whole life, and the remedies: repentance, duʿā, and putting love of Allah first. Many readers call it a must-read. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Disease+and+the+Cure+Ibn+Qayyim) |
+| 47 | *The Barakah Effect: More With Less* | Mohammed Faris (author of *The Productive Muslim*) | A modern book on productivity and success through *barakah* (divine blessing): how to get more value from your time, wealth and effort by living by Islamic principles. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Barakah+Effect+Mohammed+Faris) |
+
+**Suggested in the reel's comments:** *Ar-Raheeq Al-Makhtum* (*The Sealed Nectar*) by Safiur Rahman Mubarakpuri, a well-known biography of the Prophet ﷺ. Another commenter's advice: read the Qur'an with a translation first, and ask a trusted scholar when you have questions.
+
+---
+
 ## Reading progress
 
 - [ ] 1. The Lives of the Artists
@@ -179,3 +194,7 @@ Taken from an Instagram carousel by Avinash Priya (@avinashshelf, Dec 2026). All
 - [ ] 41. The Folly of Fools
 - [ ] 42. Believing Bullshit
 - [ ] 43. Mistakes Were Made (But Not by Me)
+- [ ] 44. The Beginning of Guidance
+- [ ] 45. The Evil of Craving for Wealth and Status
+- [ ] 46. The Disease and the Cure
+- [ ] 47. The Barakah Effect
