@@ -82,6 +82,29 @@ Taken from a reel by Kuldeep Singhania (Hindi). The books aren't actually banned
 
 ---
 
+# From post 3: "12 Books That Teach You How to Think from First Principles"
+
+Taken from an Instagram carousel by MYX Family (Dec 2026). These are about breaking problems down to the basics and reasoning back up: computing, maths, physics, biology, design and economics.
+
+| # | Book | Author | Year | What it's about | Copy |
+|---|------|--------|------|-----------------|------|
+| 20 | *The Elements of Computing Systems: Building a Modern Computer from First Principles* | Noam Nisan & Shimon Schocken | 2005 | You build a whole computer yourself, starting from one logic gate and going up through chips, memory, an assembler and a compiler to an OS. ⭐ Directly useful for Computer Systems Architecture and cyber security. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Elements+of+Computing+Systems) · ✅ Free course & projects: [nand2tetris.org](https://www.nand2tetris.org/) |
+| 21 | *The Mathematical Experience* | Philip J. Davis & Reuben Hersh | 1981 | Essays on what mathematicians really do: how proofs get found and accepted, infinity, certainty, and whether maths is discovered or invented. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Mathematical+Experience+Davis+Hersh) |
+| 22 | *Scaling: Why Is Animal Size So Important?* | Knut Schmidt-Nielsen | 1984 | How geometry, heat and mechanics force animals of different sizes to be built differently (why an elephant can't just be a giant mouse). | 🔒 [Open Library](https://openlibrary.org/search?q=Scaling+Why+Is+Animal+Size+So+Important) |
+| 23 | *Consider a Spherical Cow: A Course in Environmental Problem Solving* | John Harte | 1985 | Estimating answers to real problems (pollution, energy, climate) by stripping them down to the simplest physics, then refining. | 🔒 [Open Library](https://openlibrary.org/search?q=Consider+a+Spherical+Cow+Harte) |
+| 24 | *QED: The Strange Theory of Light and Matter* | Richard P. Feynman | 1985 | Four public lectures explaining how light and electrons interact using a few simple rules and drawn arrows instead of equations. | 🔒 [Open Library](https://openlibrary.org/search?q=QED+Strange+Theory+of+Light+and+Matter+Feynman) |
+| 25 | *Neurophilosophy: Toward a Unified Science of the Mind/Brain* | Patricia Smith Churchland | 1986 | Argues you can't answer questions about mind and consciousness without knowing how the brain works, and teaches the neuroscience basics. Heavy going. | 🔒 [Open Library](https://openlibrary.org/search?q=Neurophilosophy+Churchland) |
+| 26 | *The Evolution of Useful Things* | Henry Petroski | 1992 | The history of forks, paper clips, zips and cans: new designs come from fixing the flaws of old ones, not from "necessity". | 🔒 [Open Library](https://openlibrary.org/search?q=The+Evolution+of+Useful+Things+Petroski) |
+| 27 | *How to Prove It: A Structured Approach* | Daniel J. Velleman | 1994 | Logic, set theory and step-by-step proof strategies, with lots of exercises. ⭐ Good prep for discrete maths and cryptography. | 🔒 [Open Library](https://openlibrary.org/search?q=How+to+Prove+It+Velleman) |
+| 28 | *Cats' Paws and Catapults: Mechanical Worlds of Nature and People* | Steven Vogel | 1998 | Compares how nature and human engineers solve the same mechanical problems, and why nature rarely uses wheels, metal or right angles. | 🔒 [Open Library](https://openlibrary.org/search?q=Cats+Paws+and+Catapults+Vogel) |
+| 29 | *The Art and Craft of Problem Solving* | Paul Zeitz | 1999 | Strategies and tactics for unfamiliar problems (symmetry, pigeonhole principle, invariants) with hundreds of olympiad-style exercises. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Art+and+Craft+of+Problem+Solving+Zeitz) |
+| 30 | *The Nature of Economies* | Jane Jacobs | 2000 | Argues economies grow and correct themselves the way ecosystems do. Written as a conversation between friends. | 🔒 [Open Library](https://openlibrary.org/search?q=The+Nature+of+Economies+Jane+Jacobs) |
+| 31 | *Back-of-the-Envelope Physics* | Clifford Swartz | 2003 | Rough estimates for everyday questions (mountain heights, falling raindrops) to check if an answer is sensible before doing the full maths. | 🔒 [Open Library](https://openlibrary.org/search?q=Back-of-the-Envelope+Physics+Swartz) |
+
+**Also recommended in the post's comments:** *How to Solve It* (George Pólya), *Code: The Hidden Language of Computer Hardware and Software* (Charles Petzold, pairs well with #20), *Gödel, Escher, Bach: An Eternal Golden Braid* (Douglas Hofstadter).
+
+---
+
 ## Reading progress
 
 - [ ] 1. The Lives of the Artists
@@ -102,3 +125,15 @@ Taken from a reel by Kuldeep Singhania (Hindi). The books aren't actually banned
 - [ ] 16. Talking with Psychopaths and Savages: Beyond Evil
 - [ ] 17. The Art of Persuasion
 - [ ] 18. The Laws of Human Nature
+- [ ] 20. The Elements of Computing Systems
+- [ ] 21. The Mathematical Experience
+- [ ] 22. Scaling
+- [ ] 23. Consider a Spherical Cow
+- [ ] 24. QED
+- [ ] 25. Neurophilosophy
+- [ ] 26. The Evolution of Useful Things
+- [ ] 27. How to Prove It
+- [ ] 28. Cats' Paws and Catapults
+- [ ] 29. The Art and Craft of Problem Solving
+- [ ] 30. The Nature of Economies
+- [ ] 31. Back-of-the-Envelope Physics
